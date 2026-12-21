@@ -1,0 +1,6 @@
+{
+  "name": "Felicity Solar Zimbabwe",
+  "description": "Official Felicity Solar Zimbabwe hub in Eastlea, Harare. Premium hybrid inverters, Tier-1 LiFePO4 lithium storage, solar sizing calculator, and verified turnkey installations to beat load-shedding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

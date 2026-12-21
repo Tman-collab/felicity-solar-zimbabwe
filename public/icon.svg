@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#023616"/>
+  <circle cx="256" cy="256" r="168" fill="#1e4d2b" stroke="#8bbd92" stroke-width="6" stroke-opacity="0.35"/>
+  <!-- Solar Rays -->
+  <g stroke="#F59E0B" stroke-width="16" stroke-linecap="round">
+    <line x1="256" y1="52" x2="256" y2="84"/>
+    <line x1="256" y1="428" x2="256" y2="460"/>
+    <line x1="52" y1="256" x2="84" y2="256"/>
+    <line x1="428" y1="256" x2="460" y2="256"/>
+    <line x1="112" y1="112" x2="135" y2="135"/>
+    <line x1="377" y1="377" x2="400" y2="400"/>
+    <line x1="400" y1="112" x2="377" y2="135"/>
+    <line x1="135" y1="377" x2="112" y2="400"/>
+  </g>
+  <!-- High-Trust Lightning Bolt -->
+  <path d="M282 124L168 274h82l-20 114 114-150h-82l20-114z" fill="#F59E0B"/>
+</svg>
